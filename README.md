@@ -1,26 +1,18 @@
-## Hey there! 👋
+# Jordan Warren
 
-I'm **Jordan**, a Cloud Security Engineer specializing in **SASE, Zero Trust, and enterprise security implementations**.
+Cloud security engineer specializing in SASE, Zero Trust, and enterprise network security. I build tools to answer the questions that come up during deployments, from where a connection fails to what an AI agent can access.
 
-I work primarily with Cloud Security, but my curiosity and expertise extend into networking, offensive security, software development, and AI.
+[Portfolio](https://jordanwarren.org/) · [LinkedIn](https://www.linkedin.com/in/jordan-l-warren/) · [Email](mailto:jordan.warren529@gmail.com)
 
-I love building things. If I encounter a problem that could be solved through automation, chances are I'll try to engineer a solution for it.
+## Selected work
 
-My favorite project is **Netforge** — a Kubernetes-powered platform that deploys real, isolated network labs with live troubleshooting and AI agent integration.
+| Project | What I built |
+| --- | --- |
+| [Netforge](https://jordanwarren.org/netforge/) | A topology studio that compiles network designs into Kubernetes workloads. Engineers can run containers and VMs, inspect manifests, and troubleshoot connections in a live lab. |
+| [OpenSecurityMCP](https://github.com/WhiteHatHero/OpenSecurityMCP) | An Ollama-backed document review tool with an authenticated HTTP API and a CLI. It runs inference locally and makes document editing opt-in. |
+| [Scout Guard](https://github.com/WhiteHatHero/Scout-Skill) | An experimental hook for Claude Code and Codex that scores tool calls before execution and records its decisions in a local metadata log. |
+| [AI Security Mind Map](https://jordanwarren.org/ai-security/) | An interactive guide to AI threats, MCP trust boundaries, and practical controls. [Explore the board source](ai-security-mind-map/). |
 
-My main technologies are Kubernetes, MCP, Kali tools, Hypervisors, and experience-informed vibe coding.
+## Background
 
-**A few things about me:**
-- 🎓 B.S. Cybersecurity from Olivet Nazarene University
-- 🛡️ CompTIA Security+, CAE-CD, NSK300, NSE3, and other vendor-specific certifications
-- 🎷 Producer and multi-instrumentalist 
-- 🤖 AI enthusiast, workflows, and building things
-- ⚡ I learn best by just doing it! The best experiance is physical experiance
-
-You can find me on [LinkedIn](https://www.linkedin.com/in/jordan-l-warren/) or reach me by [email](mailto:jordan.warren529@gmail.com).
-
-*"I don't know everything, but I'll work to understand anything."*
-
-## AI security research
-
-[**AI Security Mind Map**](https://jordanwarren.org/ai-security/) — an interactive visual guide to AI threats, MCP trust boundaries, and practical controls. [View the board and source](ai-security-mind-map/).
+I hold a B.S. in Cybersecurity from Olivet Nazarene University. My credentials include CompTIA Security+, NSK300, and NSE3. Outside engineering, I produce music and play several instruments.
