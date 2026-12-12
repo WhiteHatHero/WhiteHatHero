@@ -8,7 +8,7 @@ Cloud security engineer specializing in SASE, Zero Trust, and enterprise network
 
 | Project | What I built |
 | --- | --- |
-| [Netforge](https://jordanwarren.org/netforge/) | A topology studio that compiles network designs into Kubernetes workloads. Engineers can run containers and VMs, inspect manifests, and troubleshoot connections in a live lab. |
+| [Netforge](https://jordanwarren.org/#project-netforge) | A topology studio that compiles network designs into Kubernetes workloads. Engineers can run containers and VMs, inspect manifests, and troubleshoot connections in a live lab. |
 | [OpenSecurityMCP](https://github.com/WhiteHatHero/OpenSecurityMCP) | An Ollama-backed document review tool with an authenticated HTTP API and a CLI. It runs inference locally and makes document editing opt-in. |
 | [Scout Guard](https://github.com/WhiteHatHero/Scout-Skill) | An experimental hook for Claude Code and Codex that scores tool calls before execution and records its decisions in a local metadata log. |
 | [AI Security Mind Map](https://jordanwarren.org/ai-security/) | An interactive guide to AI threats, MCP trust boundaries, and practical controls. [Explore the board source](ai-security-mind-map/). |
